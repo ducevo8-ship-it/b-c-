@@ -1,0 +1,1 @@
+{"name":"be-ca","version":"0.1.0","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"express":"^4.19.2"}}

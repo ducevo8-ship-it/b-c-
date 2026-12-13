@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bè Cá · Sinh tồn trên biển</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+</head><body>
+<canvas id="c"></canvas>
+<div id="hud" hidden>
+  <div id="top"><span id="clock"></span><span id="dist"></span></div>
+  <div id="res"></div>
+  <div id="bars"><div class="bar hp"><span>❤</span><i id="bhp"></i></div><div class="bar fd"><span>🍖</span><i id="bfd"></i></div><div class="bar wt"><span>💧</span><i id="bwt"></i></div></div>
+  <div id="cross"></div><div id="msg"></div><div id="hint"></div><div id="hotbar"></div>
+  <div id="keys">C chế tạo · E tương tác · 1-9 / lăn chuột chọn đồ · Shift chạy</div>
+</div>
+<div id="craft" hidden></div>
+<div id="flash"></div>
+<div id="start"><div class="card">
+  <h1>🛶 Bè Cá</h1><p>Sinh tồn giữa biển khơi</p>
+  <ul><li>Ném <b>móc câu</b> vớt gỗ, nhựa, thùng trôi trên biển</li><li>Chế đồ, mở rộng bè, nướng cá, lọc nước</li><li>Giữ <b>máu, đói, khát</b> và đuổi <b>cá mập</b> cắn bè</li></ul>
+  <button id="play">Chơi</button><small>WASD đi · Chuột nhìn · Space nhảy · máy tính, trình duyệt có WebGL</small>
+</div></div>
+<div id="dead" hidden><div class="card"><h1>Bạn đã chết</h1><p id="dtext"></p><button onclick="location.reload()">Chơi lại</button></div></div>
+<script type="module" src="js/main.js"></script>
+</body></html>
